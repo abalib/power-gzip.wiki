@@ -1,1 +1,5 @@
-POWER9 NX gzip programmer's manual under construction
+
+### POWER9 compression accelerators
+* [NX-gzip](https://github.com/abalib/power-gzip/wiki/NX-gzip-compression-accelerator)
+* [NX-842](https://github.com/abalib/power-gzip/wiki/NX-842-compression-accelerator)
+
