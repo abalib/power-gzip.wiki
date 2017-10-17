@@ -1,4 +1,4 @@
-NX-842 is a lossless on-chip data compression accelerator found on Power processor chips P7+, P8, and P9.  
+NX-842 is a lossless on-chip data compression accelerator found on Power processor chips P7+, P8, and P9.
 Two engines per processor socket has a combined throughput of 32 to 39 GBytes per second for compress and decompress.
 
 User-space direct access to the accelerator will be supported on P9 Linux. Follow these URLs for more information:
