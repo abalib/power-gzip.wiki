@@ -1,0 +1,1 @@
+[NX-GZIP Setup Instructions](https://github.com/abalib/power-gzip/files/3352823/nx-gzip-setup.pdf)
